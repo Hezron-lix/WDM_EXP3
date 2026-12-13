@@ -103,6 +103,9 @@ else:
 ```
 ### Output:
 
+<img width="1022" height="542" alt="image" src="https://github.com/user-attachments/assets/da199f2c-8713-4866-8cdb-d43f0b528b8a" />
+
+
 ### Visualization:
 ```python
 import matplotlib.pyplot as plt
@@ -131,5 +134,11 @@ visualize_patterns_line(party_wear_result, 'Party Wear')
 ```
 ### Output:
 
+<img width="1202" height="711" alt="image" src="https://github.com/user-attachments/assets/e2deac3d-020d-4e16-bdf4-7416fbb099c9" />
+
+<img width="1197" height="716" alt="image" src="https://github.com/user-attachments/assets/e5ae60de-5574-44f6-bbea-f1822e0ea96c" />
+
 
 ### Result:
+
+Thus GSP Algorithm In Python is implemented.
